@@ -1,2 +1,2 @@
-# Coreidaja
+# Corridaja
 App de mobilidade
